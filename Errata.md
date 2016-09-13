@@ -1,1 +1,1 @@
-# Errata
+Bisher wurden mir keine Fehler gemeldet.
