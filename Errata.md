@@ -1,1 +1,1 @@
-Bisher wurden mir keine Fehler gemeldet.
+Bisher wurden keine Fehler gemeldet.
